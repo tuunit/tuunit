@@ -31,9 +31,9 @@ My favourite language right now is **Go** and a healthy sprinkle of Bash scripti
 ## 🔔 GitHub Activity
 
 <!--START_SECTION:activity-->
-1. ❌ Closed PR [#38](https://github.com/stackitcloud/cluster-api-provider-stackit/pull/38) in [stackitcloud/cluster-api-provider-stackit](https://github.com/stackitcloud/cluster-api-provider-stackit)
-2. 🔒 Closed issue [#6](https://github.com/stackitcloud/cluster-api-provider-stackit/issues/6) in [stackitcloud/cluster-api-provider-stackit](https://github.com/stackitcloud/cluster-api-provider-stackit)
-3. 🎉 Merged PR [#1332](https://github.com/cncf/gitdm/pull/1332) in [cncf/gitdm](https://github.com/cncf/gitdm)
-4. 💪 Opened PR [#1332](https://github.com/cncf/gitdm/pull/1332) in [cncf/gitdm](https://github.com/cncf/gitdm)
-5. 🎉 Merged PR [#41](https://github.com/stackitcloud/cluster-api-provider-stackit/pull/41) in [stackitcloud/cluster-api-provider-stackit](https://github.com/stackitcloud/cluster-api-provider-stackit)
+1. 💪 Opened PR [#43](https://github.com/stackitcloud/cluster-api-provider-stackit/pull/43) in [stackitcloud/cluster-api-provider-stackit](https://github.com/stackitcloud/cluster-api-provider-stackit)
+2. 🎉 Merged PR [#42](https://github.com/stackitcloud/cluster-api-provider-stackit/pull/42) in [stackitcloud/cluster-api-provider-stackit](https://github.com/stackitcloud/cluster-api-provider-stackit)
+3. 🗣 Commented on [#37](https://github.com/stackitcloud/cluster-api-provider-stackit/issues/37#issuecomment-7272533811) in [stackitcloud/cluster-api-provider-stackit](https://github.com/stackitcloud/cluster-api-provider-stackit)
+4. ❌ Closed PR [#38](https://github.com/stackitcloud/cluster-api-provider-stackit/pull/38) in [stackitcloud/cluster-api-provider-stackit](https://github.com/stackitcloud/cluster-api-provider-stackit)
+5. 🔒 Closed issue [#6](https://github.com/stackitcloud/cluster-api-provider-stackit/issues/6) in [stackitcloud/cluster-api-provider-stackit](https://github.com/stackitcloud/cluster-api-provider-stackit)
 <!--END_SECTION:activity-->
