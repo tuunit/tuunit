@@ -31,9 +31,9 @@ My favourite language right now is **Go** and a healthy sprinkle of Bash scripti
 ## 🔔 GitHub Activity
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#43](https://github.com/stackitcloud/cluster-api-provider-stackit/pull/43) in [stackitcloud/cluster-api-provider-stackit](https://github.com/stackitcloud/cluster-api-provider-stackit)
-2. 🎉 Merged PR [#42](https://github.com/stackitcloud/cluster-api-provider-stackit/pull/42) in [stackitcloud/cluster-api-provider-stackit](https://github.com/stackitcloud/cluster-api-provider-stackit)
-3. 🗣 Commented on [#37](https://github.com/stackitcloud/cluster-api-provider-stackit/issues/37#issuecomment-7272533811) in [stackitcloud/cluster-api-provider-stackit](https://github.com/stackitcloud/cluster-api-provider-stackit)
-4. ❌ Closed PR [#38](https://github.com/stackitcloud/cluster-api-provider-stackit/pull/38) in [stackitcloud/cluster-api-provider-stackit](https://github.com/stackitcloud/cluster-api-provider-stackit)
-5. 🔒 Closed issue [#6](https://github.com/stackitcloud/cluster-api-provider-stackit/issues/6) in [stackitcloud/cluster-api-provider-stackit](https://github.com/stackitcloud/cluster-api-provider-stackit)
+1. 🎉 Merged PR [#672](https://github.com/kubara-io/kubara/pull/672) in [kubara-io/kubara](https://github.com/kubara-io/kubara)
+2. ❌ Closed PR [#717](https://github.com/kubara-io/kubara/pull/717) in [kubara-io/kubara](https://github.com/kubara-io/kubara)
+3. 💪 Opened PR [#43](https://github.com/stackitcloud/cluster-api-provider-stackit/pull/43) in [stackitcloud/cluster-api-provider-stackit](https://github.com/stackitcloud/cluster-api-provider-stackit)
+4. 🎉 Merged PR [#42](https://github.com/stackitcloud/cluster-api-provider-stackit/pull/42) in [stackitcloud/cluster-api-provider-stackit](https://github.com/stackitcloud/cluster-api-provider-stackit)
+5. 🗣 Commented on [#37](https://github.com/stackitcloud/cluster-api-provider-stackit/issues/37#issuecomment-7272533811) in [stackitcloud/cluster-api-provider-stackit](https://github.com/stackitcloud/cluster-api-provider-stackit)
 <!--END_SECTION:activity-->
