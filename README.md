@@ -31,9 +31,9 @@ My favourite language right now is **Go** and a healthy sprinkle of Bash scripti
 ## 🔔 GitHub Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#726](https://github.com/kubara-io/kubara/pull/726) in [kubara-io/kubara](https://github.com/kubara-io/kubara)
-2. 💪 Opened PR [#726](https://github.com/kubara-io/kubara/pull/726) in [kubara-io/kubara](https://github.com/kubara-io/kubara)
-3. 🎉 Merged PR [#714](https://github.com/kubara-io/kubara/pull/714) in [kubara-io/kubara](https://github.com/kubara-io/kubara)
-4. 🎉 Merged PR [#19](https://github.com/kubara-io/catalogs/pull/19) in [kubara-io/catalogs](https://github.com/kubara-io/catalogs)
-5. 🗣 Commented on [#19](https://github.com/kubara-io/catalogs/pull/19#issuecomment-7543348964) in [kubara-io/catalogs](https://github.com/kubara-io/catalogs)
+1. 🗣 Commented on [#19](https://github.com/kubara-io/catalogs/pull/19#issuecomment-7698244832) in [kubara-io/catalogs](https://github.com/kubara-io/catalogs)
+2. 💪 Opened PR [#735](https://github.com/kubara-io/kubara/pull/735) in [kubara-io/kubara](https://github.com/kubara-io/kubara)
+3. 🎉 Merged PR [#726](https://github.com/kubara-io/kubara/pull/726) in [kubara-io/kubara](https://github.com/kubara-io/kubara)
+4. 💪 Opened PR [#726](https://github.com/kubara-io/kubara/pull/726) in [kubara-io/kubara](https://github.com/kubara-io/kubara)
+5. 🎉 Merged PR [#714](https://github.com/kubara-io/kubara/pull/714) in [kubara-io/kubara](https://github.com/kubara-io/kubara)
 <!--END_SECTION:activity-->
