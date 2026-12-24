@@ -31,9 +31,9 @@ My favourite language right now is **Go** and a healthy sprinkle of Bash scripti
 ## 🔔 GitHub Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#470](https://github.com/kubara-io/catalogs/pull/470) in [kubara-io/catalogs](https://github.com/kubara-io/catalogs)
-2. 💪 Opened PR [#470](https://github.com/kubara-io/catalogs/pull/470) in [kubara-io/catalogs](https://github.com/kubara-io/catalogs)
-3. ℹ️ Labeled issue [#450](https://github.com/kubara-io/catalogs/issues/450) in [kubara-io/catalogs](https://github.com/kubara-io/catalogs)
+1. 💪 Opened PR [#743](https://github.com/kubara-io/kubara/pull/743) in [kubara-io/kubara](https://github.com/kubara-io/kubara)
+2. 🎉 Merged PR [#470](https://github.com/kubara-io/catalogs/pull/470) in [kubara-io/catalogs](https://github.com/kubara-io/catalogs)
+3. 💪 Opened PR [#470](https://github.com/kubara-io/catalogs/pull/470) in [kubara-io/catalogs](https://github.com/kubara-io/catalogs)
 4. ℹ️ Labeled issue [#450](https://github.com/kubara-io/catalogs/issues/450) in [kubara-io/catalogs](https://github.com/kubara-io/catalogs)
 5. ℹ️ Labeled issue [#450](https://github.com/kubara-io/catalogs/issues/450) in [kubara-io/catalogs](https://github.com/kubara-io/catalogs)
 <!--END_SECTION:activity-->
