@@ -31,9 +31,9 @@ My favourite language right now is **Go** and a healthy sprinkle of Bash scripti
 ## 🔔 GitHub Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#743](https://github.com/kubara-io/kubara/pull/743) in [kubara-io/kubara](https://github.com/kubara-io/kubara)
-2. 🗣 Commented on [#3614](https://github.com/oauth2-proxy/oauth2-proxy/pull/3614#issuecomment-8180017538) in [oauth2-proxy/oauth2-proxy](https://github.com/oauth2-proxy/oauth2-proxy)
-3. ❌ Closed PR [#3614](https://github.com/oauth2-proxy/oauth2-proxy/pull/3614) in [oauth2-proxy/oauth2-proxy](https://github.com/oauth2-proxy/oauth2-proxy)
-4. 💪 Opened PR [#3651](https://github.com/oauth2-proxy/oauth2-proxy/pull/3651) in [oauth2-proxy/oauth2-proxy](https://github.com/oauth2-proxy/oauth2-proxy)
-5. 🚀 Published release [v0.2.0](https://github.com/tuunit/nvim-markdown-viewer/releases/tag/v0.2.0) in [tuunit/nvim-markdown-viewer](https://github.com/tuunit/nvim-markdown-viewer)
+1. 💪 Opened PR [#3654](https://github.com/oauth2-proxy/oauth2-proxy/pull/3654) in [oauth2-proxy/oauth2-proxy](https://github.com/oauth2-proxy/oauth2-proxy)
+2. 🎉 Merged PR [#743](https://github.com/kubara-io/kubara/pull/743) in [kubara-io/kubara](https://github.com/kubara-io/kubara)
+3. 🗣 Commented on [#3614](https://github.com/oauth2-proxy/oauth2-proxy/pull/3614#issuecomment-8180017538) in [oauth2-proxy/oauth2-proxy](https://github.com/oauth2-proxy/oauth2-proxy)
+4. ❌ Closed PR [#3614](https://github.com/oauth2-proxy/oauth2-proxy/pull/3614) in [oauth2-proxy/oauth2-proxy](https://github.com/oauth2-proxy/oauth2-proxy)
+5. 💪 Opened PR [#3651](https://github.com/oauth2-proxy/oauth2-proxy/pull/3651) in [oauth2-proxy/oauth2-proxy](https://github.com/oauth2-proxy/oauth2-proxy)
 <!--END_SECTION:activity-->
